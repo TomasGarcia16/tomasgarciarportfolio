@@ -30,6 +30,18 @@ export default function PortfolioSection() {
             category="Portfolio"
             url="https://bernabe-morixe.vercel.app/"
             />
+            <Card 
+            img="images/norlux-web.png"
+            title="Nörlux Aberturas PVC"
+            category="Portfolio"
+            url="https://norluxaberturas.com/"
+            />
+            <Card 
+            img="images/jungle-growth-web.png"
+            title="Jungle Growth"
+            category="Portfolio"
+            url="https://junglegrowth.net/"
+            />
 
           </div>
         </div>
